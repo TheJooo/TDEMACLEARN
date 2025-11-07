@@ -1,0 +1,52 @@
+,model,estimator,cv_roc_auc
+13,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 GradientBoostingClassifier(max_depth=2, n_estimators=200,
+                                            random_state=42))])",0.9893
+11,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 GradientBoostingClassifier(learning_rate=0.05, max_depth=2,
+                                            n_estimators=200,
+                                            random_state=42))])",0.9886
+9,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 GradientBoostingClassifier(max_depth=2, random_state=42))])",0.9882
+12,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 GradientBoostingClassifier(learning_rate=0.05,
+                                            n_estimators=200,
+                                            random_state=42))])",0.9882
+10,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf', GradientBoostingClassifier(random_state=42))])",0.9873
+14,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 GradientBoostingClassifier(n_estimators=200,
+                                            random_state=42))])",0.9869
+7,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 GradientBoostingClassifier(learning_rate=0.05, max_depth=2,
+                                            random_state=42))])",0.9867
+8,GradientBoosting,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 GradientBoostingClassifier(learning_rate=0.05,
+                                            random_state=42))])",0.9856
+0,LogisticRegression,"Pipeline(steps=[('scaler', StandardScaler()), ('sel', SelectKBest(k=20)),
+                ('clf', LogisticRegression(max_iter=400))])",0.9952
+1,LogisticRegression,"Pipeline(steps=[('scaler', StandardScaler()), ('sel', SelectKBest(k=20)),
+                ('clf', LogisticRegression(max_iter=400))])",0.9952
+2,LogisticRegression,"Pipeline(steps=[('scaler', StandardScaler()), ('sel', SelectKBest(k=20)),
+                ('clf', LogisticRegression(max_iter=400))])",0.9952
+4,RandomForest,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 RandomForestClassifier(max_depth=8, n_estimators=150,
+                                        random_state=42))])",0.9892
+3,RandomForest,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 RandomForestClassifier(n_estimators=150, random_state=42))])",0.989
+6,RandomForest,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 RandomForestClassifier(max_depth=8, n_estimators=300,
+                                        random_state=42))])",0.9879
+5,RandomForest,"Pipeline(steps=[('sel', SelectKBest(k=20)),
+                ('clf',
+                 RandomForestClassifier(n_estimators=300, random_state=42))])",0.9877

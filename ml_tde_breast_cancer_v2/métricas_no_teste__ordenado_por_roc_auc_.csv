@@ -1,0 +1,4 @@
+,model,accuracy,precision,recall,f1,roc_auc,cv_mean_roc_auc
+0,LogisticRegression,0.9825,1.0,0.9524,0.9756,0.9964,0.9952
+1,GradientBoosting,0.9649,1.0,0.9048,0.95,0.9944,0.9893
+2,RandomForest,0.9561,1.0,0.881,0.9367,0.9931,0.9892
